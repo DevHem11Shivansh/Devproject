@@ -7,3 +7,5 @@ fifth line
 new one
 "how can i add
 two new lines specially 
+new  
+This is the line which i am adding for test
