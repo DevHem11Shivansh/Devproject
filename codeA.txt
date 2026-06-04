@@ -1,5 +1,1 @@
-This is my first code.
-This is my second day code.
-"third line"
-fourth line
-fifth line 
+Today is thursday
