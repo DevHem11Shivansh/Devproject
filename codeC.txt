@@ -1,1 +1,2 @@
 This is my new code for codeC file.
+this is second code
